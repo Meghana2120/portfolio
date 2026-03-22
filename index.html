@@ -1,129 +1,268 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meghana-Developer portfolio</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        body { background-color: rgb(27, 3, 3);
-            color : rgb(17, 13, 15);
-            font-family: poppins, sans-serif;
-            
-        }
-        nav{
-            display:flex;
-            justify-content:space-around;
-            align-items:center;
-            height: 80px;
-            background-color: rgb(228, 225, 198);
-        }
-        nav ul{
-            display:flex;
-            justify-content: center;
-        }
-        nav ul li{
-            list-style-type:none;
-            margin:0 27px;
-        }
-        nav ul li a{
-            text-decoration: none;
-            color: rgb(52, 34, 34);
-        }
-        nav ul li a:hover{
-            color: rgb(15, 3, 3);
-        }
-        main hr{
-            border: 0;
-            background:rgb(229, 192, 192);
-            height: 1.2px;
-            margin: 40px 84px;
-       }
-        .left{
-            font-size: 24px;
-            font-weight: bold;
-        }
-        .firstsection{
-            display :flex;
-            justify-content: space-around;
-            margin:23px 0;
-            margin: 80px 0;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meghana | Developer Portfolio</title>
 
-        .firstsection >div{
-            width: 30%;
-            
- }
-        .leftsection{
-            font-size: 2rem;
-            color:white;
-            margin: 70px 0;
-        }           
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 
-        .rightsection img{
-            width: 300px;
-            height: 150%;
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-        .lightbrown{
-            color:rgb(152, 117, 117);
-            font-size: 3rem;
-        }
-        #element{color:rgb(152, 117, 117);}
-        .secondsection{
-            max-width: 80vw;
-            margin:auto;
-        }
-        .secondsection h1{
-            font-size:1.5 rem;
-        }
-        </style>
+body {
+    background-color: #1b0303;
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 60px;
+    height: 80px;
+    background-color: #e4e1c6;
+}
+
+.left {
+    font-size: 24px;
+    font-weight: 600;
+    color: #000;
+}
+
+nav ul {
+    display: flex;
+}
+
+nav ul li {
+    list-style: none;
+    margin: 0 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #342222;
+    font-weight: 500;
+}
+
+nav ul li a:hover {
+    color: #000;
+}
+
+/* HERO SECTION */
+.firstsection {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 60px 40px;
+    flex-wrap: wrap;
+}
+
+.leftsection {
+    max-width: 500px;
+    font-size: 1.5rem;
+}
+
+.lightbrown {
+    color: #987575;
+    font-size: 2.8rem;
+    font-weight: 600;
+}
+
+#element {
+    color: #987575;
+    font-weight: 500;
+}
+
+.leftsection div {
+    margin: 20px 0;
+    line-height: 1.6;
+}
+
+/* IMAGE */
+.rightsection img {
+    width: 300px;
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+/* SECTION DIVIDER */
+main hr {
+    border: 0;
+    background: #e5c0c0;
+    height: 1px;
+    margin: 50px auto;
+    width: 80%;
+}
+
+/* SECOND SECTION */
+.secondsection {
+    max-width: 80%;
+    margin: auto;
+    text-align: center;
+}
+
+.secondsection h1 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.text-gray {
+    color: #aaa;
+}
+
+/* PROJECTS */
+.projects {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.project-card {
+    background: #2c0a0a;
+    padding: 20px;
+    border-radius: 10px;
+    width: 250px;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+/* CONTACT */
+.contact {
+    text-align: center;
+    margin: 60px 0;
+}
+
+.contact a {
+    color: #987575;
+    text-decoration: none;
+}
+
+/* RESPONSIVE */
+@media(max-width: 768px) {
+    nav {
+        flex-direction: column;
+        height: auto;
+        padding: 20px;
+    }
+
+    .firstsection {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .leftsection {
+        margin-bottom: 30px;
+    }
+}
+</style>
 </head>
+
 <body>
- <header>
-    <nav>
-        
-       <div class="left">Meghana's Portfolio</div>
-       <div class="right">
-       
+
+<header>
+<nav>
+    <div class="left">Meghana's Portfolio</div>
+    <div class="right">
         <ul>
-            <li><a href="/">Home</a></li>
-            <li><a href="/">About</a></li>
-            <li><a href="/">Services</a></li>
-            <li><a href="/">Projects</a></li>
-            <li><a href="/">Contact</a></li>
-       </div>
-    </nav>
-    </header> 
-    <main>
-        <section class="firstsection">
-            <div class="leftsection">
-                <span class="lightbrown">UIUX Web Developer</span>
-                <div>
-                    HI,I'm Meghana Kokas crafting & developing clean UI,scalable architecture and SEO-friendly Web applications.
-                </div>
-                 <span id="element"></span>
-            </div>
-            <div class="rightsection">
- <img src="2nd img.jpeg" alt style="width:60; height:90%;">
-            </div>
-        </section>
-        <hr>
-       <section class="secondsection">
-        <span class="text-gray"> What I have done so far </span>
-        <h1>Work Experience</h1>
-        <section/>
-      </main> 
-      <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
-      <script>
-    var typed = new Typed('#element', {
-      strings: ['<i>First</i> sentence.', '&amp; a second sentence.'],
-      typeSpeed: 50,
-    });
-  </script>
+            <li><a href="#">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="firstsection">
+    <div class="leftsection">
+        <span class="lightbrown">UI/UX Web Developer</span>
+        <div>
+            Hi, I'm Meghana Kokas crafting clean UI, scalable architecture, 
+            and SEO-friendly web applications.
+        </div>
+        <span id="element"></span>
+    </div>
+
+    <div class="rightsection">
+        <img src="2nd img.jpeg" alt="Profile Image">
+    </div>
+</section>
+
+<hr>
+
+<!-- ABOUT -->
+<section id="about" class="secondsection">
+    <span class="text-gray">Introduction</span>
+    <h1>About Me</h1>
+    <p>
+        I am a passionate UI/UX developer focused on building modern, responsive 
+        and user-friendly web applications. I enjoy turning ideas into reality 
+        using clean and efficient code.
+    </p>
+</section>
+
+<hr>
+
+<!-- PROJECTS -->
+<section id="projects" class="secondsection">
+    <span class="text-gray">My Work</span>
+    <h1>Projects</h1>
+
+    <div class="projects">
+        <div class="project-card">
+            <h3>Portfolio Website</h3>
+            <p>Personal responsive portfolio built using HTML, CSS, and JS.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Landing Page</h3>
+            <p>Modern landing page with animations and responsive design.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>UI Design</h3>
+            <p>Clean and user-friendly UI designs for web applications.</p>
+        </div>
+    </div>
+</section>
+
+<hr>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+    <h1>Contact Me</h1>
+    <p>Email: <a href="mailto:meghana@example.com">meghana@example.com</a></p>
+</section>
+
+</main>
+
+<!-- TYPED JS -->
+<script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+
+<script>
+var typed = new Typed('#element', {
+    strings: ['I build modern websites.', 'I design user experiences.', 'I love clean code.'],
+    typeSpeed: 50,
+    backSpeed: 30,
+    loop: true
+});
+</script>
+
 </body>
-</html> 
+</html>
